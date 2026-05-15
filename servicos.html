@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviços - Combustível Moçambique</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Ícones SVG -->
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+        <symbol id="icon-pump" viewBox="0 0 64 64">
+            <rect x="20" y="8" width="24" height="32" fill="none" stroke="currentColor" stroke-width="2" rx="2"/>
+            <rect x="24" y="4" width="16" height="6" fill="none" stroke="currentColor" stroke-width="2" rx="1"/>
+            <path d="M32 40 L32 56" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="32" cy="56" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+        </symbol>
+        <symbol id="icon-car" viewBox="0 0 64 64">
+            <ellipse cx="32" cy="44" rx="24" ry="8" fill="none" stroke="currentColor" stroke-width="2"/>
+            <path d="M16 44 L18 28 Q18 20 32 20 Q46 20 46 28 L48 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <circle cx="24" cy="44" r="6" fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle cx="40" cy="44" r="6" fill="none" stroke="currentColor" stroke-width="2"/>
+            <rect x="22" y="26" width="20" height="10" fill="none" stroke="currentColor" stroke-width="2" rx="2"/>
+        </symbol>
+        <symbol id="icon-wash" viewBox="0 0 64 64">
+            <path d="M32 8 Q24 16 24 26 Q24 36 32 48 Q40 36 40 26 Q40 16 32 8 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M20 50 Q24 48 28 50 Q32 52 36 50 Q40 48 44 50" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M20 56 Q24 54 28 56 Q32 58 36 56 Q40 54 44 56" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="icon-store" viewBox="0 0 64 64">
+            <path d="M16 24 L20 12 L44 12 L48 24 L48 52 Q48 56 44 56 L20 56 Q16 56 16 52 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <line x1="20" y1="24" x2="48" y2="24" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="28" y1="12" x2="24" y2="24" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="36" y1="12" x2="40" y2="24" stroke="currentColor" stroke-width="1.5"/>
+        </symbol>
+        <symbol id="icon-menu" viewBox="0 0 64 64">
+            <line x1="12" y1="16" x2="52" y2="16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <line x1="12" y1="32" x2="52" y2="32" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <line x1="12" y1="48" x2="52" y2="48" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="icon-close" viewBox="0 0 64 64">
+            <line x1="16" y1="16" x2="48" y2="48" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <line x1="48" y1="16" x2="16" y2="48" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="icon-check" viewBox="0 0 64 64">
+            <path d="M16 32 L28 44 L48 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+    </svg>
+
+    <!-- Navegação -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">COMBUSTÍVEL</span>
+                <span class="logo-sub">Moçambique</span>
+            </div>
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <svg class="icon-menu" width="24" height="24">
+                    <use xlink:href="#icon-menu"></use>
+                </svg>
+            </label>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Início</a></li>
+                <li><a href="servicos.html" class="nav-link active">Serviços</a></li>
+                <li><a href="precos.html" class="nav-link">Preços</a></li>
+                <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+                <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Nossos Serviços</h1>
+            <p>Soluções completas para o seu veículo</p>
+        </div>
+    </section>
+
+    <!-- Serviços Detalhados -->
+    <section class="services-detail">
+        <div class="container">
+            <!-- Combustíveis -->
+            <div class="service-section">
+                <div class="service-header">
+                    <svg width="64" height="64">
+                        <use xlink:href="#icon-pump"></use>
+                    </svg>
+                    <h2>Combustíveis Premium</h2>
+                </div>
+                <p>Oferecemos combustíveis de qualidade certificada, selecionados rigorosamente para garantir o melhor desempenho do seu veículo.</p>
+                <div class="service-features">
+                    <div class="feature-item">
+                        <svg width="24" height="24">
+                            <use xlink:href="#icon-check"></use>
+                        </svg>
+                        <div>
+                            <h4>Gasolina 95</h4>
+                            <p>Combustível padrão para a maioria dos veículos</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <svg width="24" height="24">
+                            <use xlink:href="#icon-check"></use>
+                        </svg>
+                        <div>
+                            <h4>Gasolina 98</h4>
+                            <p>Combustível premium para melhor desempenho</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <svg width="24" height="24">
+                            <use xlink:href="#icon-check"></use>
+                        </svg>
+                        <div>
+                            <h4>Diesel</h4>
+                            <p>Diesel de qualidade superior para motores diesel</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lavagem de Carros -->
+            <div class="service-section">
+                <div class="service-header">
+                    <svg width="64" height="64">
+                        <use xlink:href="#icon-wash"></use>
+                    </svg>
+                    <h2>Lavagem de Carros</h2>
+                </div>
+                <p>Serviço profissional de lavagem rápida e eficiente, utilizando equipamento moderno e produtos de qualidade.</p>
+                <div class="service-features">
+                    <div class="feature-item">
+                        <svg width="24" height="24">
+                            <use xlink:href="#icon-check"></use>
+                        </svg>
+                        <div>
+                            <h4>Lavagem Rápida</h4>
+                            <p>10 minutos - 150 MT</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <svg width="24" height="24">
+                            <use xlink:href="#icon-check"></use>
+                        </svg>
+                        <div>
+                            <h4>Lavagem Completa</h4>
+                            <p>Interior e exterior - 250 MT</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <svg width="24" height="24">
+                            <use xlink:href="#icon-check"></use>
+                        </svg>
+                        <div>
+                            <h4>Tratamento Especial</h4>
+                            <p>Cera e proteção - 180 MT</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Loja de Conveniência -->
+            <div class="service-section">
+                <div class="service-header">
+                    <svg width="64" height="64">
+                        <use xlink:href="#icon-store"></use>
+                    </svg>
+                    <h2>Loja de Conveniência</h2>
+                </div>
+                <p>Encontre tudo o que precisa enquanto abastece: snacks, bebidas, artigos de higiene e muito mais.</p>
+                <div class="service-features">
+                    <div class="feature-item">
+                        <svg width="24" height="24">
+                            <use xlink:href="#icon-check"></use>
+                        </svg>
+                        <div>
+                            <h4>Bebidas e Snacks</h4>
+                            <p>Grande variedade de produtos frescos</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <svg width="24" height="24">
+                            <use xlink:href="#icon-check"></use>
+                        </svg>
+                        <div>
+                            <h4>Artigos de Higiene</h4>
+                            <p>Produtos de limpeza e cuidado pessoal</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <svg width="24" height="24">
+                            <use xlink:href="#icon-check"></use>
+                        </svg>
+                        <div>
+                            <h4>Acessórios Automóveis</h4>
+                            <p>Óleos, filtros e acessórios essenciais</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <h2>Visite-nos Hoje</h2>
+            <p>Experimente o melhor em combustível e serviços</p>
+            <a href="contacto.html" class="btn btn-secondary">Contacte-nos</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Combustível Moçambique</h4>
+                    <p>Seu posto de confiança Na beira</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="servicos.html">Serviços</a></li>
+                        <li><a href="precos.html">Preços</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>Telefone: +258 86 960 2090</p>
+                    <p>Email: info@combustivel.mz</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Horário</h4>
+                    <p>Seg-Sex: 06:00 - 22:00</p>
+                    <p>Sáb-Dom: 07:00 - 21:00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Combustível Moçambique. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+</html>
+
+<style>
+    .services-detail {
+        padding: 4rem 0;
+        background-color: #FFFFFF;
+    }
+
+    .service-section {
+        margin-bottom: 4rem;
+        padding: 2rem;
+        background-color: #F5F5F5;
+        border-radius: 4px;
+        border-left: 4px solid #1B5E20;
+    }
+
+    .service-header {
+        display: flex;
+        align-items: center;
+        gap: 2rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .service-header svg {
+        stroke: #1B5E20;
+        fill: none;
+        stroke-width: 1.5;
+        flex-shrink: 0;
+    }
+
+    .service-header h2 {
+        margin: 0;
+        text-align: left;
+    }
+
+    .service-features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+        margin-top: 2rem;
+    }
+
+    .feature-item {
+        display: flex;
+        gap: 1rem;
+    }
+
+    .feature-item svg {
+        stroke: #1B5E20;
+        fill: none;
+        stroke-width: 2;
+        flex-shrink: 0;
+    }
+
+    .feature-item h4 {
+        color: #1A1A1A;
+        margin-bottom: 0.25rem;
+    }
+
+    .feature-item p {
+        color: #666666;
+        margin: 0;
+    }
+
+    @media (max-width: 768px) {
+        .service-header {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .service-header h2 {
+            text-align: center;
+        }
+
+        .service-features {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>

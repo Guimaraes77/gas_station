@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preços - Combustível Moçambique</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Ícones SVG -->
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+        <symbol id="icon-menu" viewBox="0 0 64 64">
+            <line x1="12" y1="16" x2="52" y2="16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <line x1="12" y1="32" x2="52" y2="32" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <line x1="12" y1="48" x2="52" y2="48" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="icon-close" viewBox="0 0 64 64">
+            <line x1="16" y1="16" x2="48" y2="48" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <line x1="48" y1="16" x2="16" y2="48" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        </symbol>
+    </svg>
+
+    <!-- Navegação -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">COMBUSTÍVEL</span>
+                <span class="logo-sub">Moçambique</span>
+            </div>
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <svg class="icon-menu" width="24" height="24">
+                    <use xlink:href="#icon-menu"></use>
+                </svg>
+            </label>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Início</a></li>
+                <li><a href="servicos.html" class="nav-link">Serviços</a></li>
+                <li><a href="precos.html" class="nav-link active">Preços</a></li>
+                <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+                <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Tabela de Preços</h1>
+            <p>Preços actualizados diariamente</p>
+        </div>
+    </section>
+
+    <!-- Preços -->
+    <section class="prices-section">
+        <div class="container">
+            <!-- Combustíveis -->
+            <div class="price-category">
+                <h2>Combustíveis</h2>
+                <div class="price-table">
+                    <div class="price-table-header">
+                        <div class="price-table-cell">Tipo</div>
+                        <div class="price-table-cell">Preço/Litro</div>
+                        <div class="price-table-cell">Preço/50L</div>
+                    </div>
+                    <div class="price-table-row">
+                        <div class="price-table-cell">Gasolina 95</div>
+                        <div class="price-table-cell"><span class="price-highlight">89,50 MT</span></div>
+                        <div class="price-table-cell">4.475 MT</div>
+                    </div>
+                    <div class="price-table-row">
+                        <div class="price-table-cell">Gasolina 98</div>
+                        <div class="price-table-cell"><span class="price-highlight">95,00 MT</span></div>
+                        <div class="price-table-cell">4.750 MT</div>
+                    </div>
+                    <div class="price-table-row">
+                        <div class="price-table-cell">Diesel</div>
+                        <div class="price-table-cell"><span class="price-highlight">82,00 MT</span></div>
+                        <div class="price-table-cell">4.100 MT</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Serviços -->
+            <div class="price-category">
+                <h2>Serviços</h2>
+                <div class="price-table">
+                    <div class="price-table-header">
+                        <div class="price-table-cell">Serviço</div>
+                        <div class="price-table-cell">Descrição</div>
+                        <div class="price-table-cell">Preço</div>
+                    </div>
+                    <div class="price-table-row">
+                        <div class="price-table-cell">Lavagem Rápida</div>
+                        <div class="price-table-cell">Exterior - 10 minutos</div>
+                        <div class="price-table-cell"><span class="price-highlight">150 MT</span></div>
+                    </div>
+                    <div class="price-table-row">
+                        <div class="price-table-cell">Lavagem Completa</div>
+                        <div class="price-table-cell">Interior e exterior</div>
+                        <div class="price-table-cell"><span class="price-highlight">250 MT</span></div>
+                    </div>
+                    <div class="price-table-row">
+                        <div class="price-table-cell">Tratamento Especial</div>
+                        <div class="price-table-cell">Cera e proteção</div>
+                        <div class="price-table-cell"><span class="price-highlight">180 MT</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Promoções -->
+            <div class="price-category">
+                <h2>Promoções</h2>
+                <div class="promotions">
+                    <div class="promo-item">
+                        <h3>Desconto em Grandes Compras</h3>
+                        <p>Compre 100 litros ou mais e ganhe 5% de desconto</p>
+                    </div>
+                    <div class="promo-item">
+                        <h3>Programa de Fidelização</h3>
+                        <p>Ganhe 1 ponto por cada litro - Resgate prémios</p>
+                    </div>
+                    <div class="promo-item">
+                        <h3>Combo Especial</h3>
+                        <p>Combustível + Lavagem = 10% de desconto</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Informações -->
+            <div class="price-info">
+                <h2>Informações Importantes</h2>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <h4>Moeda Local</h4>
+                        <p>Todos os preços estão em Meticais (MT), a moeda oficial de Moçambique.</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Actualizações Diárias</h4>
+                        <p>Os preços são actualizados diariamente conforme as flutuações do mercado.</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Formas de Pagamento</h4>
+                        <p>Aceitamos dinheiro, cartão de crédito, débito e transferências bancárias.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <h2>Quer Saber Mais?</h2>
+            <p>Entre em contacto connosco para informações adicionais</p>
+            <a href="contacto.html" class="btn btn-secondary">Contacte-nos</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Combustível Moçambique</h4>
+                    <p>Seu posto de confiança Na Beira</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="servicos.html">Serviços</a></li>
+                        <li><a href="precos.html">Preços</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>Telefone: +258 86 960 2090</p>
+                    <p>Email: info@combustivel.mz</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Horário</h4>
+                    <p>Seg-Sex: 06:00 - 22:00</p>
+                    <p>Sáb-Dom: 07:00 - 21:00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Combustível Moçambique. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+</html>
+
+<style>
+    .prices-section {
+        padding: 4rem 0;
+        background-color: #FFFFFF;
+    }
+
+    .price-category {
+        margin-bottom: 4rem;
+    }
+
+    .price-category h2 {
+        margin-bottom: 2rem;
+        padding-bottom: 1rem;
+        border-bottom: 2px solid #FFC107;
+    }
+
+    .promotions {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+    }
+
+    .promo-item {
+        background: linear-gradient(135deg, #1B5E20 0%, #0D3B16 100%);
+        color: #FFFFFF;
+        padding: 2rem;
+        border-radius: 4px;
+        border-left: 4px solid #FFC107;
+    }
+
+    .promo-item h3 {
+        color: #FFC107;
+        margin-bottom: 0.5rem;
+    }
+
+    .promo-item p {
+        color: rgba(255, 255, 255, 0.9);
+    }
+
+    .price-info {
+        margin-top: 4rem;
+        padding-top: 4rem;
+        border-top: 2px solid #F5F5F5;
+    }
+
+    .info-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+    }
+
+    .info-item {
+        background-color: #F5F5F5;
+        padding: 2rem;
+        border-radius: 4px;
+        border-left: 4px solid #1B5E20;
+    }
+
+    .info-item h4 {
+        color: #1A1A1A;
+        margin-bottom: 0.5rem;
+    }
+
+    .info-item p {
+        color: #666666;
+    }
+
+    @media (max-width: 768px) {
+        .promotions,
+        .info-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>

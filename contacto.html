@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Combustível Moçambique</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Ícones SVG -->
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+        <symbol id="icon-phone" viewBox="0 0 64 64">
+            <rect x="16" y="12" width="32" height="44" fill="none" stroke="currentColor" stroke-width="2" rx="4"/>
+            <rect x="18" y="14" width="28" height="32" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="32" cy="50" r="2" fill="currentColor"/>
+        </symbol>
+        <symbol id="icon-email" viewBox="0 0 64 64">
+            <rect x="12" y="16" width="40" height="32" fill="none" stroke="currentColor" stroke-width="2" rx="2"/>
+            <path d="M12 16 L32 32 L52 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+        </symbol>
+        <symbol id="icon-location" viewBox="0 0 64 64">
+            <path d="M32 8 C22 8 14 16 14 26 C14 38 32 56 32 56 C32 56 50 38 50 26 C50 16 42 8 32 8 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <circle cx="32" cy="26" r="5" fill="none" stroke="currentColor" stroke-width="2"/>
+        </symbol>
+        <symbol id="icon-clock" viewBox="0 0 64 64">
+            <circle cx="32" cy="32" r="20" fill="none" stroke="currentColor" stroke-width="2"/>
+            <line x1="32" y1="12" x2="32" y2="20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <line x1="32" y1="32" x2="32" y2="44" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <line x1="32" y1="32" x2="42" y2="32" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="32" cy="32" r="2" fill="currentColor"/>
+        </symbol>
+        <symbol id="icon-menu" viewBox="0 0 64 64">
+            <line x1="12" y1="16" x2="52" y2="16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <line x1="12" y1="32" x2="52" y2="32" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+            <line x1="12" y1="48" x2="52" y2="48" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        </symbol>
+    </svg>
+
+    <!-- Navegação -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">COMBUSTÍVEL</span>
+                <span class="logo-sub">Moçambique</span>
+            </div>
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <svg class="icon-menu" width="24" height="24">
+                    <use xlink:href="#icon-menu"></use>
+                </svg>
+            </label>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Início</a></li>
+                <li><a href="servicos.html" class="nav-link">Serviços</a></li>
+                <li><a href="precos.html" class="nav-link">Preços</a></li>
+                <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+                <li><a href="contacto.html" class="nav-link active">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contacte-nos</h1>
+            <p>Estamos aqui para ajudar</p>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Informações de Contacto -->
+                <div class="contact-info">
+                    <h2>Informações de Contacto</h2>
+                    
+                    <div class="contact-item">
+                        <svg class="contact-icon" width="40" height="40">
+                            <use xlink:href="#icon-phone"></use>
+                        </svg>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p><a href="tel:+258211234567">+258 86 96 020 90</a></p>
+                            <p class="contact-note">Disponível 24 horas</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <svg class="contact-icon" width="40" height="40">
+                            <use xlink:href="#icon-email"></use>
+                        </svg>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:info@combustivel.mz">info@combustivel.mz</a></p>
+                            <p class="contact-note">Responderemos em 24 horas</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <svg class="contact-icon" width="40" height="40">
+                            <use xlink:href="#icon-location"></use>
+                        </svg>
+                        <div>
+                            <h4>Localização</h4>
+                            <p>Manganhe,Beira</p>
+                            <p>Beira, Moçambique</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <svg class="contact-icon" width="40" height="40">
+                            <use xlink:href="#icon-clock"></use>
+                        </svg>
+                        <div>
+                            <h4>Horário</h4>
+                            <p><strong>Seg-Sex:</strong> 06:00 - 22:00</p>
+                            <p><strong>Sáb-Dom:</strong> 07:00 - 21:00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulário de Contacto -->
+                <div class="contact-form-wrapper">
+                    <h2>Envie-nos uma Mensagem</h2>
+                    <p style="color: #666; margin-bottom: 1.5rem;">Entre em contacto connosco através dos dados acima ou envie-nos um email.</p>
+
+                    <form class="contact-form">
+    
+    <div class="form-group">
+        <label for="nome">Nome Completo</label>
+        <input type="text" id="nome" name="nome" placeholder="Digite o seu nome" required>
+    </div>
+
+    <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Digite o seu email" required>
+    </div>
+
+    <div class="form-group">
+        <label for="telefone">Telefone</label>
+        <input type="tel" id="telefone" name="telefone" placeholder="+258 84 000 0000">
+    </div>
+
+    <div class="form-group">
+        <label for="assunto">Assunto</label>
+        <select id="assunto" name="assunto" required>
+            <option value="">Selecione um assunto</option>
+            <option>Informações</option>
+            <option>Encomenda de Combustível</option>
+            <option>Programa de Fidelização</option>
+            <option>Reclamação</option>
+            <option>Parceria</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label for="mensagem">Mensagem</label>
+        <textarea 
+            id="mensagem" 
+            name="mensagem" 
+            rows="6" 
+            placeholder="Escreva a sua mensagem..."
+            required>
+        </textarea>
+    </div>
+
+    <button type="submit" class="form-submit-btn">
+        Enviar Mensagem
+    </button>
+
+</form>
+                    <p style="color: #1B5E20; font-weight: 600;">Responderemos em até 24 horas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <div class="container">
+            <h2>Perguntas Frequentes</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h4>Qual é o horário de funcionamento?</h4>
+                    <p>Funcionamos de segunda a sexta das 06:00 às 22:00, e sábado e domingo das 07:00 às 21:00.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Que formas de pagamento aceitam?</h4>
+                    <p>Aceitamos dinheiro, cartão de crédito, débito e transferências bancárias.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Qual é a qualidade do combustível?</h4>
+                    <p>Todo o nosso combustível é certificado e cumpre os mais altos padrões de qualidade.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Oferecem serviço de lavagem?</h4>
+                    <p>Sim, oferecemos serviços de lavagem rápida, completa e com tratamento especial.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Posso fazer encomendas?</h4>
+                    <p>Sim, pode contactar-nos por telefone para fazer encomendas de combustível.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Vocês têm programa de fidelização?</h4>
+                    <p>Sim, temos um programa onde ganha pontos em cada litro de combustível.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <h2>Visite-nos Hoje</h2>
+            <p>Combustível de qualidade a preços justos em Maputo</p>
+            <a href="index.html" class="btn btn-secondary">Voltar ao Início</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Combustível Moçambique</h4>
+                    <p>Seu posto de confiança em Maputo</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="servicos.html">Serviços</a></li>
+                        <li><a href="precos.html">Preços</a></li>
+                        <li><a href="sobre.html">Sobre</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>Telefone: +258 86 960 2090</p>
+                    <p>Email: info@combustivel.mz</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Horário</h4>
+                    <p>Seg-Sex: 06:00 - 22:00</p>
+                    <p>Sáb-Dom: 07:00 - 21:00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Combustível Moçambique. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+</html>
+
+<style>
+    .contact-section {
+        padding: 4rem 0;
+        background-color: #FFFFFF;
+    }
+
+    .contact-wrapper {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+    }
+
+    .contact-info h2,
+    .contact-form-wrapper h2 {
+        margin-bottom: 2rem;
+    }
+
+    .contact-item {
+        display: flex;
+        gap: 1.5rem;
+        margin-bottom: 2rem;
+    }
+
+    .contact-icon {
+        color: #1B5E20;
+        stroke: #1B5E20;
+        fill: none;
+        stroke-width: 1.5;
+        flex-shrink: 0;
+    }
+
+    .contact-item h4 {
+        color: #1A1A1A;
+        margin-bottom: 0.25rem;
+    }
+
+    .contact-item p {
+        color: #666666;
+        margin-bottom: 0.25rem;
+    }
+
+    .contact-item a {
+        color: #1B5E20;
+        font-weight: 600;
+    }
+
+    .contact-note {
+        font-size: 0.9rem;
+        color: #999999;
+    }
+
+    .contact-form {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .faq-section {
+        padding: 4rem 0;
+        background-color: #F5F5F5;
+    }
+
+    .faq-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+    }
+
+    .faq-item {
+        background-color: #FFFFFF;
+        padding: 2rem;
+        border-radius: 4px;
+        border-left: 4px solid #1B5E20;
+    }
+
+    .faq-item h4 {
+        color: #1A1A1A;
+        margin-bottom: 0.5rem;
+    }
+
+    .faq-item p {
+        color: #666666;
+        margin: 0;
+    }
+
+    @media (max-width: 768px) {
+        .contact-wrapper {
+            grid-template-columns: 1fr;
+        }
+
+        .faq-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
